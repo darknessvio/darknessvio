@@ -21,10 +21,14 @@
 **Online Book Reselling**
 Full-stack book resale marketplace. I designed the MySQL schema and built the secure backend (JWT auth, role-based access, HMAC-verified payments, race-safe checkout).
 `React` `Node.js` `Express` `MySQL` `JWT`
+
 **Network Monitoring Project**
 Built to monitor and analyze network traffic/activity.
 `Networking` `C++`
 
+**Repository of Remnants**
+A honeypot disguised as a digital archive that logs, scores, and maps attacker behavior to MITRE ATT&CK in real time.
+`Node.js` `Express` `MongoDB` `Cybersecurity`
 ---
 
 ### Tools & Technologies
