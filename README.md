@@ -18,10 +18,9 @@
 
 ### Projects
 
-**Gym Management System**
-Full-stack app with a Node.js/Express REST API and SQL Server database — designed the schema, wrote migrations, and built the backend logic end-to-end.
-`Node.js` `Express` `SQL Server` `REST API`
-
+**Online Book Reselling**
+Full-stack book resale marketplace. I designed the MySQL schema and built the secure backend (JWT auth, role-based access, HMAC-verified payments, race-safe checkout).
+`React` `Node.js` `Express` `MySQL` `JWT`
 **Network Monitoring Project**
 Built to monitor and analyze network traffic/activity.
 `Networking` `C++`
